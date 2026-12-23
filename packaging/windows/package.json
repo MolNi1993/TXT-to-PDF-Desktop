@@ -1,0 +1,8 @@
+{
+  "name": "txt-to-pdf-desktop-packaging",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "resedit": "3.1.1"
+  }
+}

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=TXT to PDF Desktop
+Comment=Convert text files to PDF completely offline
+Comment[de]=Textdateien vollständig offline in PDF umwandeln
+Comment[fr]=Convertir des fichiers texte en PDF, entièrement hors ligne
+Comment[es]=Convertir archivos de texto a PDF sin conexión
+Comment[pt]=Converter arquivos de texto em PDF sem internet
+Comment[ru]=Преобразование текстовых файлов в PDF без интернета
+Comment[zh_CN]=完全离线地将文本文件转换为 PDF
+Exec=@EXEC@ %F
+Icon=@ICON@
+Terminal=false
+Categories=Office;
+MimeType=text/plain;
+Keywords=txt;pdf;text;convert;
+StartupWMClass=txt-to-pdf-desktop

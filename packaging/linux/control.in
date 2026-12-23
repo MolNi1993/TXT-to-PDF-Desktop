@@ -1,0 +1,13 @@
+Package: txt-to-pdf-desktop
+Version: @VERSION@
+Section: text
+Priority: optional
+Architecture: amd64
+Installed-Size: @SIZE@
+Maintainer: TXT to PDF Desktop <noreply@txttopdf.invalid>
+Depends: libc6 (>= 2.17), libstdc++6, libfontconfig1, libfreetype6, libgl1, libx11-6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils
+Recommends: libnotify-bin, fonts-noto-core, fonts-noto-cjk
+Description: Converts text files to PDF completely offline
+ Turns single text files or whole folders into PDFs without any internet
+ connection. The text stays searchable, all writing systems are supported and
+ the user interface is available in eleven languages.

@@ -1,0 +1,19 @@
+# Build output
+.gradle/
+.kotlin/
+/build/
+/release/
+node_modules/
+
+# IDE and system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local settings and keys
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
